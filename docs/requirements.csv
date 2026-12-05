@@ -1,0 +1,48 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Navigate all eight required sections using visible navigation.,high,1
+FR-02,FR,,"Switch between complete English, Russian and Kazakh content without leaving the single page.",high,1
+FR-03,FR,,Show a short personal introduction and language selector on the home section.,high,1
+FR-04,FR,,"Present KBTU, major, previous school and education timeline.",high,1
+FR-05,FR,,Describe selected completed subjects and clearly distinguish current subjects.,high,1
+FR-06,FR,,"Present genuine hobbies, achievements and extracurricular activities.",high,1
+FR-07,FR,,Present verified individual contributions to university projects and creative work with safe links where available.,high,1
+FR-08,FR,,Present future career and learning goals.,high,1
+FR-09,FR,,Provide safe professional contact links and a short privacy statement.,high,1
+FR-10,FR,,Allow visitors to explore additional project or art details with accessible controls.,medium,2
+FR-11,FR,,Remember selected language locally when storage is available; English is the default.,medium,2
+NFR-01,NFR,,Responsive: no horizontal scrolling at 375 px; navigation and content usable on desktop and mobile.,high,1
+NFR-02,NFR,,"Usability: consistent navigation, descriptive headings and clear interaction feedback in all languages.",high,1
+NFR-03,NFR,,"Accessibility: semantic landmarks, keyboard controls, visible focus, meaningful image alternatives, readable contrast and reduced-motion support.",high,1
+NFR-04,NFR,,"Privacy: no private identifiers, grades, documents, address, phone numbers or unapproved photographs on site.",high,1
+NFR-05,NFR,,"Security: HTTPS deployment; no exposed secrets, insecure assets or unnecessary authentication.",high,1
+NFR-06,NFR,,"Performance: optimize local images and fonts, lightweight JavaScript and animations, minimal dependencies.",high,2
+NFR-07,NFR,,"Maintainability: separate structure, styles, translations and behavior; documented commands and meaningful commits.",high,1
+NFR-08,NFR,,"Compatibility and dependability: UTF-8, localized titles, correct html lang and graceful storage failure.",high,1
+US-01,US,FR-01,"As a new visitor, I want clear navigation to find relevant content.",high,1
+AC-01,AC,US-01,"Given the homepage, When I activate each navigation link, Then it leads to the matching section.",high,1
+US-02,US,FR-02,"As a multilingual visitor, I want to choose my preferred language.",high,1
+AC-02,AC,US-02,"Given any section, When I select KK, RU or EN, Then essential text and metadata use that language without losing my section.",high,1
+US-03,US,FR-03,"As a visitor, I want to know whose portfolio I am viewing.",high,1
+AC-03,AC,US-03,"Given the homepage, When it loads, Then I see the introduction and the three marked language buttons.",high,1
+US-04,US,FR-04,"As a recruiter, I want to understand educational background.",high,1
+AC-04,AC,US-04,"Given education, When I read it, Then I see KBTU, Information Systems, Gymnasium No. 27 and the agreed timeline.",high,1
+US-05,US,FR-05,"As a recruiter, I want to see coursework and learning progress.",high,1
+AC-05,AC,US-05,"Given subjects, When I read the descriptions, Then completed and current subjects are accurately distinguished.",high,1
+US-06,US,FR-06,"As a visitor, I want to learn about the student beyond university.",high,1
+AC-06,AC,US-06,"Given activities, When I explore it, Then I see truthful hobbies and extracurricular experiences.",high,1
+US-07,US,FR-07,"As a visitor, I want to understand projects and the student’s own role.",high,1
+AC-07,AC,US-07,"Given projects, When I read them, Then I see project status, verified individual contribution and safe links when available.",high,1
+US-08,US,FR-08,"As a potential employer, I want to understand career goals.",high,1
+AC-08,AC,US-08,"Given plans, When I read them, Then I understand current internship and professional development goals.",high,1
+US-09,US,FR-09,"As a visitor, I want safe contact methods and privacy information.",high,1
+AC-09,AC,US-09,"Given contact and privacy, When I follow the professional links and read the statement, Then links are valid and the statement reflects actual data practices.",high,1
+US-10,US,NFR-01,"As a mobile visitor, I want a readable layout that fits my screen.",high,1
+AC-10,AC,US-10,"Given a 375 px viewport, When I navigate and switch languages, Then no horizontal scrolling or hidden essential content occurs.",high,1
+US-11,US,NFR-03,"As a keyboard or motion-sensitive visitor, I want accessible controls.",high,1
+AC-11,AC,US-11,"Given keyboard navigation or reduced motion, When I interact, Then controls are reachable and focused visibly and nonessential motion is reduced.",high,1
+US-12,US,FR-10,"As a portfolio visitor, I want to explore creative work.",medium,2
+AC-12,AC,US-12,"Given gallery or project detail controls, When I select an item with mouse or keyboard, Then its details are visible and I can return.",medium,2
+US-13,US,FR-11,"As a returning visitor, I want my language preference restored.",medium,2
+AC-13,AC,US-13,"Given previously selected language, When I reopen the site, Then it restores the preference if storage is available or uses a safe default if unavailable.",medium,2
+US-14,US,NFR-05,"As a visitor, I want a secure public site.",high,2
+AC-14,AC,US-14,"Given the hosted site, When I inspect requests and assets, Then they load over HTTPS with no exposed credentials or missing essential files.",high,2
