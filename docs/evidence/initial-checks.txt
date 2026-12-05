@@ -1,0 +1,4 @@
+Date: 2026-12-05
+Static validation: PASS. Eight required data-section markers, three language buttons, 109 translation keys in all languages, twelve optimized local images readable with EXIF metadata removed, image alt text, valid local anchor and asset references, UTF-8 and viewport, no external scripts or student ID in HTML.
+JavaScript syntax: node --check src/js/main.js and src/js/translations.js: PASS.
+Browser smoke test: NOT EXECUTED. Playwright attempted to launch Chromium but its executable was missing (TargetClosedError; /usr/lib/chromium/chromium not found). Responsive layout, runtime interactions, links and hosted behavior still require browser testing. No PASS result claimed for those tests.

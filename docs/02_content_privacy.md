@@ -33,3 +33,12 @@ Date: 2026-12-05. Working inventory before implementation. Student-provided fact
 | False claims | Distinguish personal and collaborative contributions, participation and awards, current and completed subjects. |
 | AI bias or misleading translations | Student reviews facts and all three languages; avoid exaggerated skill claims. |
 | Account security | No authentication or secrets; keep hosting credentials private and verify HTTPS. |
+
+
+## Implementation update (2026-12-05)
+
+Complete localized strings, including navigation, titles, image alternatives and all essential section text, are maintained in src/js/translations.js. The project descriptions use facts in the two student-provided project READMEs: Ticket Booking System (UI/UX, React frontend, booking and admin interface, search, filters, favourites, EN/RU/KK) and University System (console Java; user package, localization, Javadoc, presentation and student-reported leadership). Do not copy full project READMEs into this public repository because they contain unrelated team details and test-system information.
+
+The student supplied original drawings, portraits and model renders. See LICENSES.md for the per-file inventory. The group photographs are withheld until publication consent/rights are resolved. Third-party movie posters and team screenshots were not included in the first output. The student supplied two Blender 5.0.1 files; local Blender 4.3.2 could not open them, so the first version uses original model renders with view switches. No source .blend files are published.
+
+The website uses only public GitHub and LinkedIn contact links. It does not include a phone, personal mailbox, grades, documents, home address, private social profile or student ID. Local storage is used solely for the language preference. The host and linked services have their own privacy practices.

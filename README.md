@@ -10,10 +10,10 @@ Original scrapbook-style personal portfolio with English, Kazakh and Russian con
 ## Links
 Repository: https://github.com/kanatkyzysabina/tsis01-24B032141
 
-InfinityFree HTTPS URL to be recorded after deployment. This is a planning baseline, not a deployed release.
+InfinityFree HTTPS URL to be recorded after deployment. First website source prepared; public deployment and browser validation pending.
 
 ## How to run
-After implementation: python3 -m http.server 8000 --directory src. Open the displayed local address. The source directory is currently empty.
+After implementation: python3 -m http.server 8000 --directory src. Open the displayed local address. The website is available locally through the src directory.
 
 ## Repository map
 - src/: website files for htdocs
