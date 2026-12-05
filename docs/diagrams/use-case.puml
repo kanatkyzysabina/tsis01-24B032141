@@ -1,0 +1,20 @@
+@startuml
+left to right direction
+actor Visitor
+rectangle "Personal portfolio website" {
+  usecase "Read introduction and education" as U1
+  usecase "Browse subjects and projects" as U2
+  usecase "Explore activities and plans" as U3
+  usecase "Switch language" as U4
+  usecase "Open professional contact links" as U5
+  usecase "Read privacy statement" as U6
+  usecase "Explore optional project details" as U7
+}
+Visitor --> U1
+Visitor --> U2
+Visitor --> U3
+Visitor --> U4
+Visitor --> U5
+Visitor --> U6
+Visitor --> U7
+@enduml

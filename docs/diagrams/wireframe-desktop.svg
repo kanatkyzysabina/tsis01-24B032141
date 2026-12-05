@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1155" viewBox="0 0 1080 1155">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="40" y="27" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#222" text-anchor="start">Desktop wireframe</text>
+<rect x="40" y="43" width="1000" height="58" rx="3" fill="#f6f6f6" stroke="#555" stroke-width="1.2"/>
+<text x="56" y="78" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#222" text-anchor="start">Sabina</text>
+<text x="540.0" y="78" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222" text-anchor="middle">Home    Education    Subjects    Projects    Activities    Plans    Contact</text>
+<text x="1024" y="78" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="end">KK  RU  EN</text>
+<rect x="40" y="115" width="1000" height="208" rx="3" fill="#f6f6f6" stroke="#555" stroke-width="1.2"/>
+<text x="54" y="138" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">01  INTRODUCTION</text>
+<rect x="64" y="152" width="440" height="147" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="284.0" y="229.5" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">Name and personal introduction</text>
+<rect x="525" y="152" width="490" height="147" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="770.0" y="229.5" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">Portrait and scrapbook visuals</text>
+<rect x="40" y="337" width="1000" height="124" rx="3" fill="#f6f6f6" stroke="#555" stroke-width="1.2"/>
+<text x="54" y="360" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">02  EDUCATION</text>
+<rect x="64" y="374" width="952" height="68" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="540.0" y="412.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">2024 school graduation   &gt;   KBTU   &gt;   2028 expected graduation</text>
+<rect x="40" y="475" width="1000" height="125" rx="3" fill="#f6f6f6" stroke="#555" stroke-width="1.2"/>
+<text x="54" y="498" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">03  SUBJECTS</text>
+<rect x="64" y="512" width="575" height="70" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="351.5" y="551.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">Selected completed and current subjects</text>
+<rect x="653" y="512" width="363" height="70" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="834.5" y="551.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">Technical and creative skills</text>
+<rect x="40" y="614" width="1000" height="148" rx="3" fill="#f6f6f6" stroke="#555" stroke-width="1.2"/>
+<text x="54" y="637" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">04  PROJECTS</text>
+<rect x="64" y="650" width="300" height="93" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="214.0" y="700.5" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">Featured game</text>
+<rect x="390" y="650" width="300" height="93" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="540.0" y="700.5" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">Programming projects</text>
+<rect x="716" y="650" width="300" height="93" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="866.0" y="700.5" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">Blender work</text>
+<rect x="40" y="776" width="1000" height="140" rx="3" fill="#f6f6f6" stroke="#555" stroke-width="1.2"/>
+<text x="54" y="799" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">05  ACTIVITIES</text>
+<rect x="64" y="812" width="465" height="85" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="296.5" y="858.5" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">Hobbies and art gallery</text>
+<rect x="550" y="812" width="466" height="85" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="783.0" y="858.5" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">Achievements and extracurricular activities</text>
+<rect x="40" y="930" width="1000" height="94" rx="3" fill="#f6f6f6" stroke="#555" stroke-width="1.2"/>
+<text x="54" y="953" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">06  PLANS</text>
+<rect x="64" y="965" width="952" height="43" rx="3" fill="#fff" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="540.0" y="990.5" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="middle">Future career and study goals</text>
+<rect x="40" y="1038" width="1000" height="70" rx="3" fill="#f6f6f6" stroke="#555" stroke-width="1.2"/>
+<text x="54" y="1061" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">07  CONTACT</text>
+<text x="64" y="1094" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222" text-anchor="start">GitHub • LinkedIn</text>
+<text x="40" y="1135" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">08  PRIVACY: short public-site privacy statement</text>
+</svg>

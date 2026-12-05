@@ -5,10 +5,12 @@
 Kanatkyzy Sabina — 24B032141 — Thu, 14 - 17
 
 ## Scope
-Original Y2K editorial scrapbook portfolio with polka dots and vintage paper motifs with English, Kazakh and Russian content, eight required sections, responsive layouts and accessible interactions. Static HTML/CSS/JavaScript without authentication.
+Original scrapbook-style personal portfolio with English, Kazakh and Russian content, eight required sections, responsive layouts and accessible interactions. Static HTML/CSS/JavaScript without authentication.
 
 ## Links
-Repository and InfinityFree HTTPS URL to be recorded after creation. This is a planning baseline, not a deployed release.
+Repository: https://github.com/kanatkyzysabina/tsis01-24B032141
+
+InfinityFree HTTPS URL to be recorded after deployment. This is a planning baseline, not a deployed release.
 
 ## How to run
 After implementation: python3 -m http.server 8000 --directory src. Open the displayed local address. The source directory is currently empty.

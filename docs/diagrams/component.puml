@@ -1,0 +1,22 @@
+@startuml
+skinparam componentStyle rectangle
+actor Visitor
+node "Visitor browser" {
+  component "HTML structure" as H
+  component "CSS layout and visuals" as C
+  component "JavaScript behavior" as J
+  component "Translation data" as T
+  component "Image and font assets" as A
+  database "Browser localStorage
+(language only)" as L
+  H --> C : styles
+  H --> J : controls
+  H --> A : display
+  J --> T : read strings
+  J --> H : update language and UI
+  J --> L : read/write preference
+}
+node "InfinityFree HTTPS host" as Host
+Visitor --> H : navigate
+Host --> H : deliver static files
+@enduml
