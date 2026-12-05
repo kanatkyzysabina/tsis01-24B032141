@@ -42,3 +42,8 @@ Complete localized strings, including navigation, titles, image alternatives and
 The student supplied original drawings, portraits and model renders. See LICENSES.md for the per-file inventory. The group photographs are withheld until publication consent/rights are resolved. Third-party movie posters and team screenshots were not included in the first output. The student supplied two Blender 5.0.1 files; local Blender 4.3.2 could not open them, so the first version uses original model renders with view switches. No source .blend files are published.
 
 The website uses only public GitHub and LinkedIn contact links. It does not include a phone, personal mailbox, grades, documents, home address, private social profile or student ID. Local storage is used solely for the language preference. The host and linked services have their own privacy practices.
+
+
+## Iteration 2 update
+
+Student confirmed additional favourite music artists (Mitski, Jack Stauber, Cocteau Twins and Komsomolsk), associated genres, Witch Hat Atelier and visual hobby details. Added translations for these updates and carousel controls. The album, anime, and dance reference images and game screenshots are pending permission/license review and are for local preview only. They must not be published until authorized or replaced. Dance photographs are labeled as inspiration, not as student performances. No group photographs from Mastercard Data Quest were added.

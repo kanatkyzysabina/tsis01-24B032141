@@ -1,0 +1,106 @@
+{
+  "url": "http://localhost:8000",
+  "scope": "local",
+  "date": "2026-12-05T17:38:17.959Z",
+  "browser": "Installed Google Chrome via Playwright, headless",
+  "results": [
+    {
+      "id": "B01",
+      "ac": "AC-03",
+      "description": "Home, introduction and three marked language controls",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B02",
+      "ac": "AC-01",
+      "description": "Eight desktop navigation destinations",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B03-en",
+      "ac": "AC-02",
+      "description": "Translated text, metadata and section preservation: en",
+      "result": "FAIL",
+      "actual": "Expected values to be strictly equal:\n\u001b[32mactual\u001b[39m \u001b[31mexpected\u001b[39m\n\n\u001b[39m'\u001b[39m\u001b[32ms\u001b[39m\u001b[32mu\u001b[39m\u001b[32mb\u001b[39m\u001b[31mp\u001b[39m\u001b[31mr\u001b[39m\u001b[31mo\u001b[39m\u001b[39mj\u001b[39m\u001b[39me\u001b[39m\u001b[39mc\u001b[39m\u001b[39mt\u001b[39m\u001b[39ms\u001b[39m\u001b[39m'\u001b[39m\n"
+    },
+    {
+      "id": "B03-ru",
+      "ac": "AC-02",
+      "description": "Translated text, metadata and section preservation: ru",
+      "result": "FAIL",
+      "actual": "Expected values to be strictly equal:\n\u001b[32mactual\u001b[39m \u001b[31mexpected\u001b[39m\n\n\u001b[39m'\u001b[39m\u001b[32ms\u001b[39m\u001b[32mu\u001b[39m\u001b[32mb\u001b[39m\u001b[31mp\u001b[39m\u001b[31mr\u001b[39m\u001b[31mo\u001b[39m\u001b[39mj\u001b[39m\u001b[39me\u001b[39m\u001b[39mc\u001b[39m\u001b[39mt\u001b[39m\u001b[39ms\u001b[39m\u001b[39m'\u001b[39m\n"
+    },
+    {
+      "id": "B03-kk",
+      "ac": "AC-02",
+      "description": "Translated text, metadata and section preservation: kk",
+      "result": "FAIL",
+      "actual": "Expected values to be strictly equal:\n\u001b[32mactual\u001b[39m \u001b[31mexpected\u001b[39m\n\n\u001b[39m'\u001b[39m\u001b[32ms\u001b[39m\u001b[32mu\u001b[39m\u001b[32mb\u001b[39m\u001b[31mp\u001b[39m\u001b[31mr\u001b[39m\u001b[31mo\u001b[39m\u001b[39mj\u001b[39m\u001b[39me\u001b[39m\u001b[39mc\u001b[39m\u001b[39mt\u001b[39m\u001b[39ms\u001b[39m\u001b[39m'\u001b[39m\n"
+    },
+    {
+      "id": "B04",
+      "ac": "AC-13",
+      "description": "Language persists after reload",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B05",
+      "ac": "AC-12",
+      "description": "Manual slideshow wrap and both Blender model switches",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B06",
+      "ac": "AC-11",
+      "description": "Keyboard focus and reduced-motion carousel/vinyl",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B07",
+      "ac": "",
+      "description": "All embedded images decode; no missing alt attributes",
+      "result": "PASS",
+      "actual": "All 33 image elements decoded"
+    },
+    {
+      "id": "B08-en",
+      "ac": "AC-10",
+      "description": "375px viewport and mobile navigation: en",
+      "result": "PASS",
+      "actual": "375px overflow and menu navigation passed; visual readability still requires manual review"
+    },
+    {
+      "id": "B08-ru",
+      "ac": "AC-10",
+      "description": "375px viewport and mobile navigation: ru",
+      "result": "PASS",
+      "actual": "375px overflow and menu navigation passed; visual readability still requires manual review"
+    },
+    {
+      "id": "B08-kk",
+      "ac": "AC-10",
+      "description": "375px viewport and mobile navigation: kk",
+      "result": "PASS",
+      "actual": "375px overflow and menu navigation passed; visual readability still requires manual review"
+    },
+    {
+      "id": "B09",
+      "ac": "",
+      "description": "Finite automatic slideshow with motion enabled",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B10",
+      "ac": "",
+      "description": "No detected page script errors or failed local asset requests",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    }
+  ]
+}
