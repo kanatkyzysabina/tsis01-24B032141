@@ -223,19 +223,19 @@ footer { color:#3f2932; font:.78rem "Courier New",monospace;text-align:center;pa
 .vinyl.is-paused { animation-play-state:paused; }
 @keyframes record-spin { to { transform:rotate(360deg); } }
 .record-toggle { border:1px solid #5d4c54;background:#fff7e9;color:#352632;font-size:.67rem;padding:5px 7px;text-align:center; }
-.anime-collage { position:relative;margin-top:16px;min-height:240px;display:grid;grid-template-columns:.78fr 1.22fr;gap:8px;align-items:start;padding:6px 1px 32px; }
-.anime-collage figure { background:#fff9ee;border:1px solid #8a7b72;padding:4px;box-shadow:2px 3px #a4a390; }
-.anime-collage img { width:100%;height:auto; }
-.anime-poster { grid-row:span 2;transform:rotate(-4deg); }
-.anime-landscape { transform:rotate(3deg); }
-.anime-book { transform:rotate(-3deg); }
-.anime-collage .anime-cutout { position:absolute;bottom:0;right:-1%;width:60%;background:none;padding:0;border:none;box-shadow:none;filter:drop-shadow(2px 4px 1px #5a45375e);transform:rotate(2deg); }
-.dance-collage { display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px;align-items:center; }
-.dance-collage figure { background:#fffaf4;border:1px solid #9f837e;padding:5px 5px 13px;transform:rotate(-4deg); }
-.dance-collage figure:nth-child(2) { transform:rotate(5deg); }
-.dance-collage img { width:100%;aspect-ratio:1;object-fit:cover; }
+
+
+
+
+
+
+
+
+
+
+
 .reference-caption { font-size:.72rem!important;color:#5f4352;margin-top:13px; }
-@media (max-width:600px) { .record-shelf { grid-template-columns:1.6fr 1fr; } .anime-collage { min-height:0; } }
+@media (max-width:600px) { .record-shelf { grid-template-columns:1.6fr 1fr; } }
 @media (prefers-reduced-motion:reduce) { .vinyl,.editor-sticker,.editor-sticker:hover { animation:none!important; } .game-slides .game-slide { transition:none!important; } }
 
 /* Visual polish: handwriting, photo arrangements and scroll motion. */
@@ -292,23 +292,22 @@ footer { color:#3f2932; font:.78rem "Courier New",monospace;text-align:center;pa
 @keyframes playhead-sweep { to { left: 84%; } }
 
 .hobby-note.anime { overflow: visible; }
-.anime-collage { grid-template-columns: .82fr 1.18fr; align-items: start; padding-bottom: 30px; min-height: 0; }
-.anime-poster { align-self: start; }
-.anime-collage .anime-cutout { left: -10%; right: auto; bottom: -1%; width: 50%; z-index: 2; transform: rotate(-4deg); }
-.anime-collage .anime-book { transform: rotate(-2deg); }
+
+
+
 
 .hobby-note.dance { display: flex; flex-direction: column; }
 .dance .hobby-icon { position: absolute; top: 22px; right: 23px; margin: 0; }
 .dance h3 { padding-right: 38px; }
-.dance-collage { position: relative; flex: 1; display: block; min-height: 245px; aspect-ratio: 1.22; margin-top: 23px; isolation: isolate; }
-.dance-collage::before { content: ""; position: absolute; inset: 5% 8% 10%; background: #fff4dc; border: 1px solid #b89c89; transform: rotate(4deg); z-index: -1; background-image: repeating-linear-gradient(0deg,transparent 0 18px,#d8c8b5 19px,transparent 20px); }
-.dance-collage figure { position: absolute; box-shadow: 3px 5px #83546240; padding: 6px 6px 11px; }
-.dance-collage .dance-main { left: 1%; top: 3%; width: 62%; transform: rotate(-7deg); }
-.dance-collage .dance-secondary { right: 0; bottom: 5%; width: 66%; transform: rotate(6deg); z-index: 1; }
-.dance-collage .dance-main img { aspect-ratio: 1; object-fit: cover; }
-.dance-collage .dance-secondary img { aspect-ratio: 1.45; object-fit: cover; object-position: center; }
-.dance-collage figure::before { content: ""; position: absolute; width: 31%; height: 15px; top: -7px; left: 34%; background: #dbbd8caa; transform: rotate(-5deg); }
-.dance-years { position: absolute; right: 5%; top: 7%; font-size: 3.5rem; line-height: 1; color: #893c58; transform: rotate(12deg); }
+
+
+
+
+
+
+
+
+
 .reference-caption { margin-top: 9px; }
 
 
@@ -319,8 +318,8 @@ footer { color:#3f2932; font:.78rem "Courier New",monospace;text-align:center;pa
     .hero h1 { font-size: clamp(2.6rem,10vw,4.4rem); }
     .editing-stickers { min-height: 0; padding: 17px 12px; gap: 18px 12px; }
     .editor-logo { width: min(100%,88px); }
-    .anime-collage .anime-cutout { left: -6%; width: 46%; }
-    .dance-collage { min-height: 210px; }
+
+
 }
 @media (prefers-reduced-motion: reduce) {
     .timeline-playhead { animation: none !important; }
@@ -348,7 +347,7 @@ footer { color:#3f2932; font:.78rem "Courier New",monospace;text-align:center;pa
 .learning-layout { display:grid; grid-template-columns: minmax(0,1fr); gap:30px; }
 .course-list {
     list-style: none; counter-reset: course; display: grid;
-    grid-template-columns: repeat(2,minmax(0,1fr)); gap: 17px 20px;
+    grid-template-columns: repeat(2,minmax(0,1fr)); gap: 17px 20px; align-items: start;
     padding: 0; background:none; border:0; box-shadow:none;
 }
 .course-list li, .course-list li:last-child {
@@ -589,4 +588,207 @@ nav { gap:clamp(9px,1.25vw,19px); }
     .record-shelf {grid-template-columns:minmax(0,1fr);}
     .record-side {grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;}
     .vinyl {width:min(100%,110px);}
+}
+
+/* Two scrapbook palettes. Physical paper illustrations retain their original colors. */
+.theme-toggle {flex:0 0 44px;min-height:44px;width:44px;padding:0;border:1px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:3px;}
+.theme-symbol {display:block;font-size:1.6rem;line-height:1;}
+.reference-caption {margin-top:12px;font-size:.8rem;line-height:1.5;}
+html[data-theme="night"] {
+    color-scheme:dark;--ink:#f3e8df;--cream:#352d38;--paper:#423642;
+    --pink:#e7b2c8;--deep-pink:#f4b1d0;--rose:#705164;--green:#c3dcb7;
+    --line:#937d8b;--project-paper:#33473f;--cocoa:#f0e7db;--sage:#485e50;
+    --tape:#c3a67ea0;
+}
+[data-theme="night"] body {background:#252029;}
+[data-theme="night"] .header {background:#332b37;}
+[data-theme="night"] main {box-shadow:8px 9px #1a161e;}
+[data-theme="night"] .hero::before,[data-theme="night"] .hero-collage {background-color:#68465d;background-image:radial-gradient(#a27490 1.7px,transparent 1.7px);}
+[data-theme="night"] .education {background:#3d343d;}
+[data-theme="night"] .subjects {background-color:#4c3849;background-image:repeating-linear-gradient(90deg,transparent 0 23px,#c08ba015 23px 25px);}
+[data-theme="night"] .projects {background:#33473f;color:var(--ink);}
+[data-theme="night"] .projects::before,[data-theme="night"] .projects::after {background:#33473f;}
+[data-theme="night"] .activities {background:#3a333d;}
+[data-theme="night"] .plans {background:#4e394b;}
+[data-theme="night"] .contact {background:#3b4b43;}
+[data-theme="night"] .privacy,[data-theme="night"] footer {background:#322a35;color:var(--ink);}
+[data-theme="night"] .school-note,[data-theme="night"] .hobby-note.edit,[data-theme="night"] .hobby-note.dance {background:#5c4054;}
+[data-theme="night"] .uni-note,[data-theme="night"] .toolbox,[data-theme="night"] .hobby-note.music,[data-theme="night"] .hobby-note.anime {background:#40554b;}
+[data-theme="night"] .game-feature,[data-theme="night"] .project-pair article,[data-theme="night"] .model-pair article,[data-theme="night"] .milestones,[data-theme="night"] .letter {background:#413642;color:var(--ink);box-shadow:4px 5px #211b24;}
+[data-theme="night"] .tool-deco {background:none;color:#63354b;}
+[data-theme="night"] .camera-top,[data-theme="night"] .camera-bottom,[data-theme="night"] .hero-caption,[data-theme="night"] .album-sleeve,[data-theme="night"] .ticket-stub {color:#302331;}
+[data-theme="night"] .year,[data-theme="night"] .text-link,[data-theme="night"] .hobby-icon,[data-theme="night"] .reference-caption,[data-theme="night"] .letter-heart {color:#f5bdd3;}
+[data-theme="night"] .status,[data-theme="night"] .status-completed {color:#241c20;}
+[data-theme="night"] .languages button,[data-theme="night"] .switcher button,[data-theme="night"] .record-toggle,[data-theme="night"] .menu-toggle {background:#372c3a;color:#f4e9e1;border-color:#d7a9c0;}
+[data-theme="night"] .languages button[aria-pressed="true"],[data-theme="night"] .switcher button[aria-pressed="true"] {background:#f0d0df;color:#302331;}
+[data-theme="night"] .button,[data-theme="night"] .contact-links .button {background:#f0d0df;color:#302331;}
+[data-theme="night"] .contact-links .button:nth-child(2) {background:#c5d8bb;color:#26352e;}
+[data-theme="night"] .button:hover {background:#fff3db;color:#302331;}
+[data-theme="night"] .plans::before {background:#4e394b;}
+[data-theme="night"] .skip-link {color:#241c20;}
+[data-theme="night"] .section-number {background:#e8b3c9;color:#302331;}
+[data-theme="night"] :focus-visible {outline-color:#ffd38c;}
+@media(max-width:440px){.header{gap:6px;padding:8px 10px}.menu-toggle{padding:5px 8px}.theme-toggle{flex-basis:44px}}
+[data-theme="night"] .status-completed {background:#c8dbc3;color:#243328;}
+[data-theme="night"] .editor-sticker,[data-theme="night"] .dance-years {color:#f5bdd3;}
+[data-theme="night"] .hobby-note .hobby-icon {color:#f5bdd3;}
+[data-theme="night"] .project-pair article:nth-child(2),[data-theme="night"] .model-pair article:nth-child(2) {background:#413642;}
+/* Openable prints and the little study notes. */
+.art-hint {font-family:var(--handwritten);font-weight:700;margin-bottom:8px;color:var(--deep-pink);}
+.art-gallery {margin-bottom:24px;}
+.art-open {width:100%;display:block;padding:0;border:0;background:transparent;text-align:center;color:#583b4a;}
+.art-open-label {display:block;font-family:var(--handwritten);font-size:.85rem;padding-top:7px;}
+.art-open:hover .art-open-label {text-decoration:underline;}
+.art-open img {transition:filter .25s;}
+.art-open:hover img {filter:saturate(1.15);}
+.art-dialog {width:min(92vw,940px);max-height:90dvh;overflow:auto;margin:auto;padding:16px;background:var(--paper);color:var(--ink);border:2px solid var(--line);box-shadow:8px 9px #0005;}
+.art-dialog[open] {display:grid;gap:10px;animation:art-unfold .3s ease-out;}
+.art-dialog::backdrop {background:#292029cf;}
+.art-dialog-top,.art-dialog-controls {display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.art-dialog-top {font-family:var(--handwritten);font-size:1.3rem;font-weight:bold;}
+.art-dialog button {min-width:44px;min-height:44px;background:var(--cream);color:var(--ink);border:1px solid var(--line);font-size:1.5rem;}
+.art-full {display:block;width:auto;max-width:100%;max-height:calc(90dvh - 140px);object-fit:contain;margin:auto;}
+.art-full[hidden] {display:none;}
+@keyframes art-unfold {from{opacity:.5;scale:.95}to{opacity:1;scale:1}}
+.course-details {margin-top:8px;}
+.course-details summary {display:list-item;cursor:pointer;min-height:44px;padding:8px 0;color:var(--deep-pink);font-family:var(--handwritten);font-size:1rem;font-weight:bold;}
+.course-details p {border-left:2px solid var(--deep-pink);padding-left:10px;margin:0 0 6px;}
+.reading-ribbon {position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--deep-pink);transform-origin:left;transform:scaleX(var(--reading-progress,0));pointer-events:none;}
+.theme-symbol {transition:transform .25s;}
+.theme-toggle:hover .theme-symbol {transform:rotate(-15deg);}
+@media(prefers-reduced-motion:reduce){.art-dialog[open]{animation:none}.theme-symbol,.art-open img{transition:none}.reading-ribbon{display:none}}
+.course-details summary:focus-visible {outline:3px solid #225a39;outline-offset:3px;}
+[data-theme="night"] .course-details summary:focus-visible {outline-color:#ffd38c;}
+
+.album-select {display:block;width:100%;padding:0;border:0;background:none;}
+.album-select[aria-pressed="true"] {outline:3px solid #a04c70;outline-offset:2px;}
+.album-select:focus-visible {outline:3px solid #225a39;outline-offset:4px;}
+.record-current {font-family:var(--handwritten);font-size:.92rem!important;font-weight:bold;text-align:center;overflow-wrap:anywhere;}
+.music-hint {font-family:var(--handwritten);color:var(--deep-pink);font-size:1rem!important;margin-top:12px;}
+.vinyl[data-sleeve="1"] .vinyl-label {background:#f0ce95;}
+.vinyl[data-sleeve="2"] .vinyl-label {background:#a6c9a9;}
+.vinyl[data-sleeve="3"] .vinyl-label {background:#b6b2d2;}
+[data-theme="night"] .album-select:focus-visible {outline-color:#ffd38c;}
+
+.record-current {grid-column:1/-1;}
+
+/* Editorial chapter titles with handwritten accents retained on notes and labels. */
+.hero h1, :lang(kk) .hero h1, :lang(ru) .hero h1 {
+    font-family:var(--serif);font-weight:400;letter-spacing:-.045em;line-height:1.05;
+    font-size:clamp(2.8rem,6vw,6.2rem);font-size:min(16cqw,6.2rem);
+    overflow-wrap:normal;word-break:normal;text-wrap:balance;
+}
+:lang(kk) .hero h1 {font-size:clamp(2.4rem,5vw,4.9rem);font-size:min(14cqw,4.9rem);}
+:lang(ru) .hero h1 {font-size:clamp(2.4rem,5vw,5.2rem);font-size:min(14.5cqw,5.2rem);}
+.section-heading {align-items:center;gap:clamp(10px,1.5vw,20px);}
+.section-heading h2 {
+    font-family:var(--serif);font-weight:400;font-size:clamp(2.05rem,4.1vw,3.9rem);
+    letter-spacing:-.045em;line-height:1.12;overflow-wrap:normal;word-break:normal;text-wrap:balance;
+}
+.section-heading h2::after {height:10%;bottom:0;background:#dba6ad80;}
+.section-number {font:700 .83rem/1.2 var(--handwritten);flex:0 0 auto;}
+.hobby-note h3,.art-heading h3,.milestones h3,.toolbox h3 {
+    font-family:var(--serif);font-weight:400;letter-spacing:-.04em;line-height:1.13;
+    font-size:clamp(1.55rem,2.8vw,2.6rem);overflow-wrap:normal;
+}
+.reading-list {margin:25px 0 8px;padding:16px 14px 20px;background:var(--paper);border:1px solid var(--line);box-shadow:3px 4px #58364220;transform:rotate(-1deg);}
+.reading-label {font-family:var(--handwritten);font-weight:700;color:var(--deep-pink);margin-bottom:12px;}
+.book-notes {list-style:none;padding:0;margin:0;display:grid;gap:10px;}
+.book-notes li {display:grid;grid-template-columns:2rem minmax(0,1fr) 1.3rem;align-items:center;gap:8px;padding:12px 10px;background:#e9cead;color:#493a33;border:1px solid #9f8274;border-left:7px double #8c615b;box-shadow:2px 3px #4e3c3030;font:1.13rem/1.2 var(--serif);}
+.book-notes li:nth-child(2) {background:#acb99c;transform:rotate(1deg);}
+.book-notes li:nth-child(3) {background:#e9bacb;transform:rotate(-1.5deg);}
+.book-index {font:bold .7rem/1 var(--handwritten);opacity:.75;}
+.book-symbol {font-size:1.1rem;text-align:center;}
+.dance-paper {margin:18px auto 5px;max-width:340px;width:100%;position:relative;isolation:isolate;}
+.dance-paper::before {content:"";position:absolute;z-index:-1;inset:0 2% 1%;background:#f8eed7;border:1px solid #a68975;transform:rotate(1deg);box-shadow:3px 4px #85545b38;background-image:repeating-linear-gradient(0deg,transparent 0 18px,#c5a99a36 18px 19px);}
+.paper-dancer {display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(1px 3px 0 #81546720);}
+.dance-play {align-self:center;margin:5px auto 2px;padding:8px 20px;min-height:44px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);font:700 1rem var(--handwritten);transform:rotate(-2deg);box-shadow:2px 3px #58364235;}
+.dance-play:hover {transform:rotate(0);color:var(--deep-pink);}
+.dancer-body {transform-box:view-box;transform-origin:175px 252px;}
+.dancer-skirt {transform-box:view-box;transform-origin:175px 138px;}
+.dancer-arm-left {transform-box:view-box;transform-origin:151px 95px;}
+.dancer-arm-right {transform-box:view-box;transform-origin:199px 95px;}
+.dance-paper.dance-replay .dancer-body {animation:dancer-step 1.8s ease-in-out 3;}
+.dance-paper.dance-replay .dancer-skirt {animation:dancer-skirt .9s ease-in-out 6;}
+.dance-paper.dance-replay .dancer-arm-left {animation:dancer-arm-left 1.8s ease-in-out 3;}
+.dance-paper.dance-replay .dancer-arm-right {animation:dancer-arm-right 1.8s ease-in-out 3;}
+@keyframes dancer-step {0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(-7px,-3px) rotate(-4deg)}50%{transform:translate(0,-1px)}75%{transform:translate(7px,-3px) rotate(4deg)}}
+@keyframes dancer-skirt {0%,100%{transform:rotate(0) scaleX(1)}50%{transform:rotate(1.5deg) scaleX(1.045)}}
+@keyframes dancer-arm-left {0%,100%{transform:rotate(0)}25%{transform:rotate(8deg)}75%{transform:rotate(-8deg)}}
+@keyframes dancer-arm-right {0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+[data-theme="night"] .dance-paper::before {background-color:#bca7a1;}
+@media(prefers-reduced-motion:reduce){.paper-dancer *{animation:none!important}.dance-play{display:none}}
+/* The selected thumbnail occupies a stable stage until its decoded original is ready. */
+.art-dialog {width:min(94vw,940px);max-height:94vh;max-height:94dvh;overflow:auto;padding:12px 16px;}
+.art-dialog[open] {display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:8px;animation:none;}
+.art-dialog-top {font-family:var(--serif);font-weight:400;}
+.art-stage {height:min(66vh,640px);height:min(66dvh,640px);display:grid;place-items:center;min-height:0;background:#251e27;border:1px solid var(--line);overflow:hidden;}
+.art-stage .art-full {display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;min-width:0;min-height:0;}
+.art-dialog-meta {display:grid;justify-items:center;gap:2px;min-width:0;text-align:center;}
+.art-original {font-size:.78rem;text-decoration:underline;text-underline-offset:2px;color:var(--deep-pink);}
+@media(max-width:600px){.hero h1{font-size:clamp(2.8rem,12vw,4.5rem)}:lang(kk) .hero h1{font-size:min(13cqw,4rem)}:lang(ru) .hero h1{font-size:min(14cqw,4rem)}.art-dialog{padding:8px}.art-stage{height:min(62dvh,640px)}.book-notes li{font-size:1rem}}
+
+/* Night journal: every paper surface gets its own legible ink and accent.
+   Keep photographic and illustrated content at its original colors. */
+[data-theme="night"] .course-list {background:transparent;border:0;box-shadow:none;}
+[data-theme="night"] .course-list li {
+    background:#443747;color:#f8eee5;border-color:#9b7e93;box-shadow:3px 4px #271e2a;
+}
+[data-theme="night"] .course-list li:nth-child(4n+2) {background:#414b40;border-color:#85967e;}
+[data-theme="night"] .course-list li:nth-child(4n+3) {background:#543d50;border-color:#aa839b;}
+[data-theme="night"] .course-list li:nth-child(4n+4) {background:#493d39;border-color:#a58d7e;}
+[data-theme="night"] .course-list li:last-child {background:#344c40;border-color:#8baf92;}
+[data-theme="night"] .course-list li::before {color:#f2bdd2;}
+[data-theme="night"] .course-status {background:#edc4d4;color:#482635;}
+[data-theme="night"] .course-list li:last-child .course-status {background:#c8dbc3;color:#243b2b;}
+[data-theme="night"] .course-details summary {color:#ffd0e1;}
+[data-theme="night"] .course-details p {border-color:#e7a8c7;}
+[data-theme="night"] .subjects {
+    background-color:#3b303d;
+    background-image:repeating-linear-gradient(90deg,transparent 0 23px,#c08ba012 23px 24px);
+}
+[data-theme="night"] .section-heading h2::after {background:#a4768950;}
+[data-theme="night"] .switcher {background:#302832;border-top:1px solid #896c82;}
+[data-theme="night"] .milestones {
+    background:repeating-linear-gradient(0deg,#413642 0 27px,#594b58 28px,#413642 29px);
+}
+[data-theme="night"] .letter {
+    background-color:#413642;
+    background-image:repeating-linear-gradient(0deg,transparent 0 28px,#bd9bb013 28px 29px);
+}
+[data-theme="night"] .letter li span:first-child {color:#f5bdd3;}
+[data-theme="night"] .book-notes li {background:#594438;color:#fff2e0;border-color:#a98b76;}
+[data-theme="night"] .book-notes li:nth-child(2) {background:#435244;color:#fff2e0;border-color:#91a58a;}
+[data-theme="night"] .book-notes li:nth-child(3) {background:#5b4053;color:#fff2e0;border-color:#b28aa4;}
+[data-theme="night"] .book-index {opacity:1;color:#f8d4bc;}
+[data-theme="night"] .album-select[aria-pressed="true"] {outline-color:#f1a8c8;}
+[data-theme="night"] .album-select:focus-visible {outline-color:#ffd38c;}
+[data-theme="night"] .contact-links .button:hover {background:#fff3db;color:#302331;}
+
+.course-tags {display:flex;flex-wrap:wrap;gap:6px;margin:11px 0 2px;align-items:center;}
+.course-tags span {display:inline-block;max-width:100%;overflow-wrap:anywhere;background:#ecd9df;color:#62364b;border:1px solid #bf98a8;padding:3px 8px;border-radius:3px;font-size:.73rem;line-height:1.3;font-weight:700;}
+.course-list li:last-child .course-tags span {background:#d6e4ca;color:#314e35;border-color:#a6b899;}
+[data-theme="night"] .course-tags span {background:#edc4d4;color:#482635;border-color:#edc4d4;}
+[data-theme="night"] .course-list li:last-child .course-tags span {background:#c8dbc3;color:#243b2b;border-color:#c8dbc3;}
+
+@media (prefers-reduced-motion: no-preference) {
+    @supports (interpolate-size: allow-keywords) and selector(details::details-content) {
+        .course-details {
+            interpolate-size: allow-keywords;
+        }
+
+        .course-details::details-content {
+            height: 0;
+            opacity: 0;
+            overflow: hidden;
+            content-visibility: hidden;
+            transition: height .3s ease, opacity .22s ease, content-visibility .3s allow-discrete;
+        }
+
+        .course-details[open]::details-content {
+            height: auto;
+            opacity: 1;
+            content-visibility: visible;
+        }
+    }
 }

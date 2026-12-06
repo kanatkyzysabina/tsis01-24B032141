@@ -3,6 +3,80 @@
     const menuButton = document.querySelector('[data-testid="menu"]');
     const navigation = document.getElementById('navigation');
     let currentLanguage = 'en';
+    const themeButton = document.querySelector('[data-theme-toggle]');
+    let theme = 'day';
+
+    function applyTheme(value) {
+        theme = value === 'night' ? 'night' : 'day';
+        document.documentElement.dataset.theme = theme;
+        themeButton.setAttribute('aria-pressed', String(theme === 'night'));
+        themeButton.dataset.aria = theme === 'night' ? 'theme.day' : 'theme.night';
+        themeButton.setAttribute('aria-label', translations[currentLanguage][themeButton.dataset.aria]);
+        themeButton.querySelector('.theme-symbol').textContent = theme === 'night' ? '☀' : '☾';
+        try { localStorage.setItem('preferredTheme', theme); } catch { /* Optional storage. */ }
+    }
+
+    try { applyTheme(localStorage.getItem('preferredTheme')); } catch { applyTheme('day'); }
+    themeButton.addEventListener('click', () => applyTheme(theme === 'night' ? 'day' : 'night'));
+
+    const artDialog = document.getElementById('art-viewer');
+    const artButtons = [...document.querySelectorAll('[data-art-index]')];
+    let artIndex = 0;
+    let artTrigger = null;
+    if (artDialog && artButtons.length) {
+        const stage = artDialog.querySelector('.art-stage');
+        const originalLink = artDialog.querySelector('.art-original');
+        let artRequest = 0;
+        const showArt = index => {
+            artIndex = (index + artButtons.length) % artButtons.length;
+            const request = ++artRequest;
+            const button = artButtons[artIndex];
+            const thumbnail = button.querySelector('img');
+            const source = button.dataset.full || thumbnail.getAttribute('src');
+            const decorate = (image, width, height) => {
+                image.className = 'art-full';
+                image.width = width;
+                image.height = height;
+                image.dataset.alt = thumbnail.dataset.alt;
+                image.alt = translations[currentLanguage][image.dataset.alt] ?? thumbnail.alt;
+                image.hidden = false;
+                return image;
+            };
+            const preview = decorate(new Image(), thumbnail.width, thumbnail.height);
+            preview.src = thumbnail.getAttribute('src');
+            stage.replaceChildren(preview);
+            originalLink.href = source;
+            artDialog.querySelector('.art-dialog-count').textContent = (artIndex + 1) + ' / ' + artButtons.length;
+            const original = decorate(new Image(), Number(button.dataset.fullWidth) || thumbnail.width, Number(button.dataset.fullHeight) || thumbnail.height);
+            original.src = source;
+            original.decode().then(() => {
+                if (request !== artRequest || !artDialog.open) return;
+                original.alt = translations[currentLanguage][original.dataset.alt] ?? thumbnail.alt;
+                stage.replaceChildren(original);
+            }).catch(() => { /* Keep the correct preview if the full image fails to load. */ });
+        };
+        artButtons.forEach(button => button.addEventListener('click', () => {
+            artTrigger = button;
+            showArt(Number(button.dataset.artIndex));
+            artDialog.showModal();
+            artDialog.querySelector('[data-art-close]').focus();
+        }));
+        artDialog.querySelector('[data-art-close]').addEventListener('click', () => artDialog.close());
+        artDialog.querySelector('[data-art-prev]').addEventListener('click', () => showArt(artIndex - 1));
+        artDialog.querySelector('[data-art-next]').addEventListener('click', () => showArt(artIndex + 1));
+        artDialog.addEventListener('keydown', event => {
+            if(event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+                event.preventDefault();
+                showArt(artIndex + (event.key === 'ArrowRight' ? 1 : -1));
+            }
+        });
+        artDialog.addEventListener('click', event => { if (event.target === artDialog) artDialog.close(); });
+        artDialog.addEventListener('close', () => {
+            ++artRequest;
+            stage.replaceChildren();
+            artTrigger?.focus();
+        });
+    }
 
     let pointerAnchor = null;
     let languageRestoreId = 0;
@@ -170,8 +244,20 @@
     syncSlideshow();
 
     // Decorative items move in both directions; text cards stay stationary.
+    const dancePaper = document.querySelector('.dance-paper');
+    const danceButton = document.querySelector('[data-dance-play]');
+    if (dancePaper && danceButton) {
+        danceButton.addEventListener('click', () => {
+            dancePaper.classList.remove('scroll-enter', 'dance-replay');
+            void dancePaper.offsetWidth;
+            dancePaper.classList.add('dance-replay');
+        });
+        dancePaper.addEventListener('animationend', event => {
+            if (event.animationName === 'dancer-step') dancePaper.classList.remove('dance-replay');
+        });
+    }
     const decorativeSelector = '.camera-card, .portrait-mini, .hero-caption, .polaroid, ' +
-        '.art-print, .editor-sticker, .album-sleeve, .anime-collage figure, .dance-collage figure, ' +
+        '.art-print, .editor-sticker, .album-sleeve, .book-notes li, .dance-paper, ' +
         '.scrap-deco:not(.tool-bubble)';
     const movingPieces = [...document.querySelectorAll(decorativeSelector)].map((element, index) => {
         element.classList.add('scroll-piece');
@@ -195,6 +281,11 @@
     }
 
     function updateScrollMotion() {
+        const root = document.documentElement;
+        if (root.scrollHeight && root.style) {
+            const scrollable = root.scrollHeight - window.innerHeight;
+            root.style.setProperty('--reading-progress', String(scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0));
+        }
         motionFrame = null;
         const height = window.innerHeight;
         const mobile = window.innerWidth <= 600;
@@ -205,7 +296,7 @@
             const centre = rect.top + rect.height / 2 - piece.y;
             const progress = reduce ? 0 : Math.max(-1, Math.min(1, (height / 2 - centre) / (height / 2)));
             const decorative = piece.element.classList.contains('scrap-deco');
-            const crowded = piece.element.matches('.album-sleeve, .art-print, .anime-collage figure, .dance-collage figure');
+            const crowded = piece.element.matches('.album-sleeve, .art-print, .book-notes li, .dance-paper');
             const travel = mobile ? (crowded ? 5 : 10) : (crowded ? 9 : decorative ? 30 : 18);
             const y = Math.round(progress * travel * piece.direction);
             const x = Math.round(progress * (mobile ? 2 : crowded ? 2 : 6) * piece.direction);
@@ -232,6 +323,13 @@
     const record = document.querySelector('.vinyl');
     const recordButton = document.querySelector('[data-record-toggle]');
     let recordPaused = motionPreference.matches;
+    const sleeves = [...document.querySelectorAll('[data-record-index]')];
+    const selectedArtist = document.querySelector('.record-current');
+    sleeves.forEach(button => button.addEventListener('click', () => {
+        sleeves.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+        record.dataset.sleeve = button.dataset.recordIndex;
+        selectedArtist.textContent = button.dataset.artist;
+    }));
 
     function setRecordPaused(paused) {
         recordPaused = paused;
