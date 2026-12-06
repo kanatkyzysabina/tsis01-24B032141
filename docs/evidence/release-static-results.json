@@ -1,0 +1,44 @@
+[
+  {
+    "id": "S01",
+    "description": "Required markers and navigation",
+    "result": "PASS",
+    "actual": "8 section and navigation markers; 5 test identifiers"
+  },
+  {
+    "id": "S02",
+    "description": "Translation dictionary and text rules",
+    "result": "PASS",
+    "actual": "181 keys per language; all referenced keys present; no em dashes"
+  },
+  {
+    "id": "S03",
+    "description": "Assets and intrinsic sizes",
+    "result": "PASS",
+    "actual": "27 image elements; 33 local resource paths; 4 original-size files; WebP decode and dimensions verified"
+  },
+  {
+    "id": "S04",
+    "description": "Syntax check",
+    "result": "PASS",
+    "actual": "JS syntax and CSS brace balance"
+  },
+  {
+    "id": "S05",
+    "description": "Privacy and link scheme",
+    "result": "PASS",
+    "actual": "HTTPS-only external destinations; no form inputs, student ID, or additional storage keys"
+  },
+  {
+    "id": "S06",
+    "description": "Current media integrity",
+    "result": "PASS",
+    "actual": "31 WebP files match current snapshot hashes; no EXIF entries; not proof of copyright permission"
+  },
+  {
+    "id": "S07",
+    "description": "Mocked DOM interactions",
+    "result": "PASS",
+    "actual": "PASS: record selection; simulated art dialog, wrap navigation and focus return; day/night theme and storage; finite carousel at 2.1 s intervals, manual wraparound, KK language and storage, calculated section restore, repeatable entrance, reversible movement, reduced motion, menu toggle."
+  }
+]

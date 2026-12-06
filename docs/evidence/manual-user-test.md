@@ -1,6 +1,6 @@
-# Manual user testing
+# Manual user testing (6 December 2026)
 
-Date: 2026-12-05, approximately 23:12–23:18 (Almaty time).
+Date: 2026-12-06 (Almaty time).
 Participant: Tester A, a friend of the student. Name and profile picture omitted for privacy.
 Environment: physical mobile phone, Google Chrome; model, OS and viewport width not supplied.
 Website: https://sabinasjournal.freedev.app
@@ -20,6 +20,6 @@ Translated from the tester's Russian messages:
 
 ## Result
 
-PASS for the observed general mobile usability review. No defect was reported by this tester and no design or code change was required based on their feedback. The original conversation screenshot was provided by the student as evidence and is kept privately; this anonymized translation is the public evidence record. The response did not itemize each navigation, language or project-control check, so it is not treated as independently verified per-control execution. The separate Chrome automated tests cover these checks.
+PASS for the observed general mobile usability review. No defect was reported by this tester and no design or code change was required based on their feedback. The student confirmed that Tester A reviewed the website on 6 December 2026 and that these messages are the complete feedback. The response did not itemize each navigation, language or project-control check, so it is not treated as independently verified per-control execution. The separate Chrome automated tests cover these checks.
 
-The following are separate remaining checks: external professional/project links, privacy and repository secret review, publication permissions, and final release consistency.
+The final 6 December browser regressions are documented separately in browser-release-local/ and browser-release-hosted/.

@@ -31,3 +31,8 @@ Other observations:
 - Fix and retest (if needed):
 
 Confirm final visual appearance and translation correctness with the student after the test.
+
+Additional checks for the final release:
+- AC-15: switch theme with keyboard and mouse, reload, inspect both themes in EN/RU/KK and check text contrast and mobile layout.
+- AC-16: expand/collapse each course note; compare against actual studied topics and student confirmation.
+- AC-12: open a gallery print, move between pictures, close with Escape and verify focus returns; ensure full image is not clipped.

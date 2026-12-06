@@ -1,0 +1,141 @@
+{
+  "url": "http://localhost:8001",
+  "scope": "local",
+  "date": "2026-12-06T01:52:50.940Z",
+  "browser": "Installed Google Chrome via Playwright, headless",
+  "results": [
+    {
+      "id": "B01",
+      "ac": "AC-03",
+      "description": "Home, introduction and three marked language controls",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B02",
+      "ac": "AC-01",
+      "description": "Eight desktop navigation destinations",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B03-en",
+      "ac": "AC-02",
+      "description": "Translated text, metadata and section preservation: en",
+      "result": "PASS",
+      "actual": "All translated text and metadata matched; Projects offset 149.6px → 149.3px"
+    },
+    {
+      "id": "B03-ru",
+      "ac": "AC-02",
+      "description": "Translated text, metadata and section preservation: ru",
+      "result": "PASS",
+      "actual": "All translated text and metadata matched; Projects offset 150.3px → 150.6px"
+    },
+    {
+      "id": "B03-kk",
+      "ac": "AC-02",
+      "description": "Translated text, metadata and section preservation: kk",
+      "result": "PASS",
+      "actual": "All translated text and metadata matched; Projects offset 150.3px → 150.1px"
+    },
+    {
+      "id": "B04",
+      "ac": "AC-13",
+      "description": "Language persists after reload",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B05",
+      "ac": "AC-12",
+      "description": "Manual slideshow wrap and both project view switches",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B06",
+      "ac": "AC-11",
+      "description": "Keyboard focus and reduced-motion carousel/vinyl",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B07",
+      "ac": "",
+      "description": "All embedded images decode; no missing alt attributes",
+      "result": "PASS",
+      "actual": "All 27 image elements decoded"
+    },
+    {
+      "id": "B08-en",
+      "ac": "AC-10",
+      "description": "375px viewport and mobile navigation: en",
+      "result": "PASS",
+      "actual": "375px overflow and menu navigation passed; visual readability still requires manual review"
+    },
+    {
+      "id": "B08-ru",
+      "ac": "AC-10",
+      "description": "375px viewport and mobile navigation: ru",
+      "result": "PASS",
+      "actual": "375px overflow and menu navigation passed; visual readability still requires manual review"
+    },
+    {
+      "id": "B08-kk",
+      "ac": "AC-10",
+      "description": "375px viewport and mobile navigation: kk",
+      "result": "PASS",
+      "actual": "375px overflow and menu navigation passed; visual readability still requires manual review"
+    },
+    {
+      "id": "B09",
+      "ac": "",
+      "description": "Finite automatic slideshow with motion enabled",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B16",
+      "ac": "",
+      "description": "Dancer remains still until manually activated",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B12",
+      "ac": "AC-15",
+      "description": "Day and night theme, accessible label, persistence and all languages",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B13",
+      "ac": "AC-13; AC-15",
+      "description": "Preferences safely work when storage is unavailable",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B14",
+      "ac": "AC-12; AC-16",
+      "description": "Keyboard gallery viewer and expandable course notes",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B15",
+      "ac": "AC-12",
+      "description": "Choose decorative record sleeves with keyboard",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    },
+    {
+      "id": "B10",
+      "ac": "",
+      "description": "No detected page script errors or failed local asset requests",
+      "result": "PASS",
+      "actual": "Assertions passed"
+    }
+  ]
+}

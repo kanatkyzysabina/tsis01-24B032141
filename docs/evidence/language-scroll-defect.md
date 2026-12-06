@@ -18,3 +18,5 @@ Verification: JavaScript syntax and the updated mocked DOM suite passed. Real Ch
 First Chrome run after the correction: 12 PASS / 2 FAIL. B03-en passed. B03-ru and B03-kk failed in the setup stage before any target language click: both had scrollY=0 and Projects top=2334.78125px. The test now skips redundant language clicks and waits until the language-switching class has been removed before proceeding, so a pending restoration frame cannot overwrite the next test's setup position. No assertion has been removed. Final browser regression is pending.
 
 Final local Chrome regression: 14 PASS / 0 FAIL, shown in the student’s terminal screenshot on 2026-12-05. B03 passed for EN, RU and KK, including the unchanged 5 px offset tolerance. Actual machine-generated evidence: docs/evidence/browser-local/results.json and associated screenshots.
+
+The three earlier machine-readable result files are retained together in docs/evidence/browser-history.json, keyed by their original paths.

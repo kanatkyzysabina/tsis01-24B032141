@@ -1,25 +1,42 @@
 # Testing, security and quality
 
-## Verified preliminary checks
+## Final browser results (6 December 2026)
 
-The refined preview passed the static and mocked DOM tests described in docs/evidence/refinement-checks.md. These checks include the eight sections, language dictionary consistency, local resource paths, JavaScript syntax, image dimensions, and simulated interactions. The browser runner in docs/evidence/browser-check.cjs is prepared for the student's installed Google Chrome. The student ran the final version on their Mac using installed Google Chrome via Playwright. The submitted terminal screenshot confirms 14 PASS and 0 FAIL on 2026-12-05. Full results and screenshots are generated on the student’s machine under docs/evidence/browser-local/.
+I ran the updated Playwright checks in installed Google Chrome on my computer, first at http://localhost:8001 and then at https://sabinasjournal.freedev.app. The local run returned 19 PASS and 0 FAIL. The hosted run returned 20 PASS and 0 FAIL, including the HTTPS check.
 
-## Browser automation
+| Check | Result | Evidence |
+|---|---|---|
+| Local Chrome | 19 PASS, 0 FAIL | docs/evidence/browser-release-local/results.json |
+| Hosted Chrome | 20 PASS, 0 FAIL | docs/evidence/browser-release-hosted/results.json |
+| Static and mocked checks | 7 PASS, 0 FAIL | docs/evidence/release-static-results.json |
 
-Run a local static server from the repository root, then run the browser runner against http://localhost:8000. The runner saves dated actual results and screenshots in docs/evidence/browser-local/. After deployment, run it against the HTTPS site URL; evidence is saved separately in docs/evidence/browser-hosted/. This is a test-only tool, not a website dependency.
+The local and hosted browser checks cover eight navigation destinations, three languages and metadata, section position, preference persistence, the slideshow, model views, keyboard focus, reduced motion, 27 image elements, 375 px mobile navigation, day/night switching, unavailable browser storage, artwork viewer, expandable notes and decorative record selection. B16 verifies that the dancer stays still before the button is clicked. B10 reported no page script errors or failed local asset requests. B11 checks HTTPS and insecure resources on the hosted site. Twenty screenshots from each browser run record the appearance in both themes and all three languages. The mobile viewport test is not a physical-device test.
 
-The tests exercise navigation, all three language dictionaries and metadata, section preservation, language persistence, slideshow and model controls, keyboard focus, reduced motion, images, 375 px width, mobile menu navigation, and resource errors. The hosted run additionally checks HTTPS and insecure requests. On 2026-12-05 the student ran the same script against https://sabinasjournal.freedev.app. The terminal screenshot confirms **15 PASS / 0 FAIL**, including the extra HTTPS check. The actual local and hosted results are recorded in docs/tests.csv, alongside five static content checks of the final HTML. A partial automated or static check is not evidence for the entirety of its acceptance criterion. AC-09 (external links and privacy) still needs manual execution. The hosted HTTPS portion of AC-14 passed; the repository secrets/privacy audit remains separate. Manual visual, factual, and storage-failure testing remains open.
+The static and mocked checks verified source paths, WebP decoding, translation keys, JavaScript syntax, privacy scope, image metadata and simulated interactions. They are separate from real Chrome checks.
 
-## Manual user testing
+## Safari compatibility and external links (6 December 2026)
 
-On 2026-12-05 Tester A, a friend of the student, used the deployed site on a physical phone with Google Chrome. The student requested language switching, section navigation and screenshot controls. The tester reported comfortable text and image sizes, pleasant colours, easy-to-understand information, and no functional bugs noticed. No changes were required from this review. The tester did not separately enumerate the results of each requested interaction. An anonymized translated record is available in docs/evidence/manual-user-test.md; the original screenshot is kept privately.
+I opened the hosted website in Safari on my Mac at 15:45 to 15:46. The English, Russian and Kazakh home pages and desktop menu labels displayed correctly. I reached Contact and saw the privacy notice in Kazakh. GitHub opened my public profile. LinkedIn opened its sign-in/registration page; the profile itself requires authentication. The six screenshots and observations are in docs/evidence/safari-2026-12-06/. Results are recorded as T-106 to T-109.
 
-The required independent manual user review has therefore been performed. The separate manual link, factual and privacy checks remain to be completed.
+The static portfolio has no form element, so form submission testing is not applicable (T-110).
 
-## Defects and corrections
+## Manual user testing (6 December 2026)
 
-See docs/evidence/refinement-checks.md and docs/05_ai_review.md for the implemented changes from the earlier review. See docs/evidence/language-scroll-defect.md for the real debugging sequence: 11 PASS / 3 FAIL, 11 PASS / 3 FAIL, 12 PASS / 2 FAIL, and then 14 PASS / 0 FAIL. The final local browser regression passed after the website correction and synchronized test setup.
+Tester A accessed the deployed website on a physical phone using Chrome. They liked the readable text, image sizes, colours and clarity, and reported no observed functional defects. Their anonymized feedback is in docs/evidence/manual-user-test.md. They did not itemize every interaction. The updated controls were covered separately by the 6 December browser tests.
 
-## HTTPS, input validation, secrets, authentication, failure handling, backup
+## Defects and retests
 
-The website is static and contains no login, backend or form inputs. Language preference is stored locally, with a fallback when storage is unavailable. Deployment over HTTPS and the hosted resource checks passed. External-link validation, a repository history scan for secrets/privacy, and verification of publication permissions remain pending. Keep Git history and a release backup. Do not claim that a production check passed until it has been performed.
+On 5 December the language switch could move the page away from Projects. The scroll restoration was corrected, and the earlier run passed 14/14 local and 15/15 hosted checks. The original failures remain in tests.csv and docs/evidence/language-scroll-defect.md.
+
+On 6 December the dancer started moving on entry to its section before the visitor clicked the button. The CSS was changed so the animation only runs after manual activation. B16 now passes locally and on the hosted site. The final runs also check gallery navigation and theme behavior.
+
+## How to reproduce
+
+1. From the repository root, start python3 -m http.server 8001 --directory src.
+2. With Playwright and Chrome installed, run NODE_PATH="$HOME/.tsis-browser-check/node_modules" node docs/evidence/browser-check.cjs http://localhost:8001.
+3. Repeat with https://sabinasjournal.freedev.app. The runner saves JSON and screenshots.
+4. Run python3 docs/evidence/release-static-check.py and node docs/evidence/release-mock-test.cjs for source and mock checks.
+
+## Security and limitations
+
+No forms, login, backend or tracking in the site code. Only language and theme preferences are stored. The denied-storage check passed. Local assets and HTTPS resource loading passed; these results are not a complete credential or Git history audit. The automated suite used Chrome; manual Safari checks covered the three languages, menu rendering, Contact, GitHub and LinkedIn. LinkedIn requires sign-in. Other browsers and a full Safari regression suite were not tested. The full test register is docs/tests.csv.

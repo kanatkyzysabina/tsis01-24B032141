@@ -1,10 +1,10 @@
-# Refined local preview
+# Historical refined local preview (5 December; superseded by current candidate)
 
 Date: 2026-12-05
 
 ## Changelog
 
-Claude independently reviewed the second iteration. ChatGPT implemented the selected suggestions from the student's exact brief in ai/exchange-07.md.
+Claude independently reviewed the second iteration. ChatGPT implemented the selected suggestions from the student's implementation prompt in ai/exchange-07.md.
 
 - Added Privacy to navigation and all five project status labels; clarified the two individual Blender contributions.
 - Added language-switch section restoration, English fallback, consistent RU/KK names and punctuation, and accessible control labels.

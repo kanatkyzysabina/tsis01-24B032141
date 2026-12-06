@@ -1,30 +1,27 @@
-# Deployment and launch
+# InfinityFree deployment
 
-## Hosting platforms
-InfinityFree free shared hosting, free freedev.app subdomain. The static website was uploaded through the browser File Manager to htdocs using ZIP extraction. The uploaded website files are the contents of src, not the entire repository.
+Public HTTPS URL: https://sabinasjournal.freedev.app
 
-## Public URL
-https://sabinasjournal.freedev.app
+Repository: https://github.com/kanatkyzysabina/tsis01-24B032141
 
-## Launch date
-2026-12-05 (Almaty time), initial hosted test version.
+## Deployment and verification
 
-## Release identifier
-Final v1.0 tag and commit SHA pending the manual test and final submission checks. The current upload is a test release, not yet the tagged submission.
+I first uploaded the website on 5 December 2026. The hosted browser suite passed 15 checks.
+
+On 6 December I replaced the site files in the InfinityFree htdocs directory with the updated static website. I ran the final local and hosted browser tests. The hosted results were saved at 06:53:56 Almaty time, with 20 PASS and 0 FAIL. The local results were 19 PASS and 0 FAIL. The hosted run verified HTTPS and no insecure loaded resources, three languages, mobile layout at 375 px, theme switching and the interactive controls. On 6 December an independent tester also visited the website on a phone using Chrome.
+
+The website requires no database or login. Only the contents of src are deployed to htdocs. Documentation and submission files remain in the repository.
 
 ## Evidence
-- docs/evidence/browser-hosted/results.json
-- docs/evidence/browser-hosted/desktop-en-home.png
-- docs/evidence/browser-hosted/desktop-ru-home.png
-- docs/evidence/browser-hosted/desktop-kk-home.png
-- docs/evidence/browser-hosted/mobile-en-home.png
-- docs/evidence/browser-hosted/mobile-ru-home.png
-- docs/evidence/browser-hosted/mobile-kk-home.png
 
-## Checks on hosted site
-The student executed the Chrome/Playwright browser suite against the HTTPS URL on 2026-12-05. Their terminal output showed 15 PASS and 0 FAIL. The suite verified desktop navigation, translations and section preservation, language storage, project controls, keyboard focus and reduced motion, image decoding, alt attribute presence, 375px mobile navigation and horizontal overflow in three languages, automatic slideshow, captured resource failures and the HTTPS check. Full results are stored locally in the evidence directory and are mapped in docs/tests.csv.
+- docs/evidence/browser-release-hosted/results.json
+- docs/evidence/browser-release-hosted/desktop-en-home.png
+- docs/evidence/browser-release-hosted/night-en-home.png
+- docs/evidence/browser-release-hosted/mobile-en-home.png
+- docs/evidence/browser-release-hosted/mobile-ru-home.png
+- docs/evidence/browser-release-hosted/mobile-kk-home.png
+- docs/evidence/browser-release-hosted/art-viewer.png
 
-Manual review on a physical mobile phone in Chrome was completed by Tester A on 2026-12-05; no functional bugs were reported. See docs/evidence/manual-user-test.md. External-link validation, asset-rights review, privacy/secrets audit and final release verification remain open. No unverified permissions are claimed.
+The final submission uses the v1.0 tag. The full 40-character SHA is obtained with git rev-parse v1.0 after creating the tag. External profile links were checked manually in Safari; LinkedIn requires sign-in. A public Git history may retain historical files after removal from the current source.
 
-## Hosting limitations
-The hosting dashboard warned that DNS caching could delay global availability for up to 72 hours. The student’s hosted browser run succeeded. The independent tester also accessed the site on a physical mobile phone in Chrome. No authentication or database is used.
+On 6 December at 15:45 to 15:46 I also checked the published site in Safari on macOS. The screenshots show all three languages, Contact, the public GitHub profile and the LinkedIn sign-in page. See docs/evidence/safari-2026-12-06/.
