@@ -2,7 +2,7 @@
   "student_id": "24B032141",
   "full_name": "Kanatkyzy Sabina",
   "group": "Thu, 14 - 17",
-  "site_url": "https://",
+  "site_url": "https://sabinasjournal.freedev.app",
   "repo_url": "https://github.com/kanatkyzysabina/tsis01-24B032141",
   "release_tag": "v1.0",
   "vibe_platform": "ChatGPT",
@@ -13,5 +13,9 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Blender projects use still renders instead of a live 3D viewer.",
+    "The record selector is decorative and does not play music.",
+    "Automated regression tests used Chrome; manual Safari checks passed for the languages and contact links. LinkedIn requires sign-in to view the profile."
+  ]
 }

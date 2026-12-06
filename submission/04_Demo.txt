@@ -1,4 +1,4 @@
-URL: https://
+URL: https://sabinasjournal.freedev.app
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required
+Known limitations: Blender projects use still renders instead of a live 3D viewer. The record selector is decorative and does not play music. Automated browser tests used Chrome; manual Safari checks covered languages and contact links. LinkedIn requires sign-in to view the profile.

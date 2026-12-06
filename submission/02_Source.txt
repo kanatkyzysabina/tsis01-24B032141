@@ -1,2 +1,5 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/kanatkyzysabina/tsis01-24B032141
+Vibe coding platform: ChatGPT (generation and implementation); Claude (review).
+Separate platform project URL: not applicable; complete source is maintained in GitHub.
+AI evidence: ai/ and submission/03_AI_Evidence.pdf.
+Editable UML: docs/diagrams/. Asset inventory: LICENSES.md.
