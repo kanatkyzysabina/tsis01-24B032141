@@ -9,6 +9,8 @@ rectangle "Personal portfolio website" {
   usecase "Open professional contact links" as U5
   usecase "Read privacy statement" as U6
   usecase "Explore optional project details" as U7
+  usecase "Switch day/night appearance" as U8
+  usecase "Open artwork and study notes" as U9
 }
 Visitor --> U1
 Visitor --> U2
@@ -17,4 +19,6 @@ Visitor --> U4
 Visitor --> U5
 Visitor --> U6
 Visitor --> U7
+Visitor --> U8
+Visitor --> U9
 @enduml

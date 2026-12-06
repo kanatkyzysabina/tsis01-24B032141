@@ -8,7 +8,7 @@ FR-06,FR,,"Present genuine hobbies, achievements and extracurricular activities.
 FR-07,FR,,Present verified individual contributions to university projects and creative work with safe links where available.,high,1
 FR-08,FR,,Present future career and learning goals.,high,1
 FR-09,FR,,Provide safe professional contact links and a short privacy statement.,high,1
-FR-10,FR,,Allow visitors to explore additional project or art details with accessible controls.,medium,2
+FR-10,FR,,Allow visitors to explore project views and open full-size gallery images with accessible controls.,medium,2
 FR-11,FR,,Remember selected language locally when storage is available; English is the default.,medium,2
 NFR-01,NFR,,Responsive: no horizontal scrolling at 375 px; navigation and content usable on desktop and mobile.,high,1
 NFR-02,NFR,,"Usability: consistent navigation, descriptive headings and clear interaction feedback in all languages.",high,1
@@ -41,8 +41,14 @@ AC-10,AC,US-10,"Given a 375 px viewport, When I navigate and switch languages, T
 US-11,US,NFR-03,"As a keyboard or motion-sensitive visitor, I want accessible controls.",high,1
 AC-11,AC,US-11,"Given keyboard navigation or reduced motion, When I interact, Then controls are reachable and focused visibly and nonessential motion is reduced.",high,1
 US-12,US,FR-10,"As a portfolio visitor, I want to explore creative work.",medium,2
-AC-12,AC,US-12,"Given gallery or project detail controls, When I select an item with mouse or keyboard, Then its details are visible and I can return.",medium,2
+AC-12,AC,US-12,"Given gallery or project detail controls, When I select an item with mouse or keyboard, Then its details are visible and I can return or close the viewer.",medium,2
 US-13,US,FR-11,"As a returning visitor, I want my language preference restored.",medium,2
 AC-13,AC,US-13,"Given previously selected language, When I reopen the site, Then it restores the preference if storage is available or uses a safe default if unavailable.",medium,2
 US-14,US,NFR-05,"As a visitor, I want a secure public site.",high,2
 AC-14,AC,US-14,"Given the hosted site, When I inspect requests and assets, Then they load over HTTPS with no exposed credentials or missing essential files.",high,2
+FR-12,FR,,Allow visitors to select day or night appearance and remember the choice when storage is available.,medium,3
+FR-13,FR,,Allow visitors to expand study notes without obstructing the essential subject overview.,medium,3
+US-15,US,FR-12,"As a visitor, I want a comfortable appearance and a remembered choice.",medium,3
+AC-15,AC,US-15,"Given a fresh page, When I switch day/night and reload, Then the selected theme persists when storage is available, with safe default otherwise.",medium,3
+US-16,US,FR-13,"As a visitor, I want to read additional study notes.",medium,3
+AC-16,AC,US-16,"Given the subject list, When I activate a study note with mouse or keyboard, Then its localized content expands and can be collapsed.",medium,3

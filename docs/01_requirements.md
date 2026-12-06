@@ -1,6 +1,6 @@
 # Requirements baseline and Agile plan
 
-Date: 2026-12-05. Initial planning baseline, before website generation. Student review pending. No teacher approval, completed implementation or tests claimed.
+Date: 2026-12-05. Initial planning baseline, before website generation. Initial scope and requirements, with later changes recorded below.
 
 ## Audience and goals
 
@@ -28,7 +28,7 @@ Individual work; deadline 6 December 2026, 23:59:59 UTC+5; no paid hosting or do
 
 ## Requirements and prioritized backlog
 
-The authoritative list in requirements.csv defines 11 functional requirements, 8 non-functional requirements, 14 user stories and 14 Given / When / Then acceptance criteria with stable IDs.
+The authoritative list in requirements.csv defined 11 functional requirements, 8 non-functional requirements, 14 user stories and 14 Given / When / Then acceptance criteria in the first two iterations with stable IDs.
 
 | Priority | Iteration | Items | Exit criteria |
 |---|---|---|---|
@@ -37,4 +37,7 @@ The authoritative list in requirements.csv defines 11 functional requirements, 8
 | Medium | 2 | FR-10, FR-11, NFR-06; visual refinement, gallery, preference, performance | Interactions enhance rather than block essential content. |
 | High | 2 | AI review, traceability, final evidence, reflection, five submission files and v1.0 tag | All artifacts consistent with verified release. |
 
-Record actual iteration changes and supervision feedback in subsequent updates. Do not retroactively claim an unobserved checkpoint.
+The project was completed independently according to the assignment instructions. See docs/08_checkpoints.md for progress at each stage.
+
+## Iteration 3: publication-safe visual revision and interactions
+The 6 December release adds FR-12 (theme preference) and FR-13 (expandable study notes); AC-12 now includes the full-image gallery. Final backlog totals: 13 FR, 8 NFR, 16 US and 16 AC. Priority high: replace uncertain imagery, verify ownership and privacy, retain previous evidence honestly. Priority medium: day/night theme, fuller course descriptions and enlarged gallery. The local and hosted browser suites passed on 6 December. The final commit is identified by the v1.0 tag. The teacher did not hold separate approval meetings during development.

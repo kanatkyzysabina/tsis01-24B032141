@@ -1,6 +1,6 @@
 # Software design
 
-Date: 2026-12-05. Planned design, before the initial implementation. Student review and any teacher feedback will be recorded separately.
+Date: 2026-12-05. Planned design, before the initial implementation. The initial design was prepared before implementation.
 
 ## Overview and navigation
 
@@ -26,14 +26,14 @@ The browser receives the site files from a free InfinityFree HTTPS subdomain. Th
 | src/js/main.js | Language switching, navigation, preference persistence and optional gallery interactions |
 | src/assets/photos/ | Approved optimized photographs |
 | src/assets/projects/ | Approved drawings, screenshots and model renders |
-| src/assets/decorations/ | Original or permission-cleared decorative visuals |
+| src/assets/decor/ | Original or permission-cleared decorative visuals |
 | src/assets/fonts/ | Licensed local fonts when needed |
 
 The editable UML sources are diagrams/use-case.puml and diagrams/component.puml.
 
 ## Language switching and storage
 
-English is the initial default. Selecting KK, RU or EN updates visible essential content, document title and the html lang attribute while maintaining the visitor's current section. All translations use matching stable keys. The active button is visibly identifiable and accessible to assistive technology. Store only the selected language in localStorage when available, with a safe default and graceful failure if storage is unavailable. No personal data is collected by application code.
+English is the initial default. Selecting KK, RU or EN updates visible essential content, document title and the html lang attribute while maintaining the visitor's current section. All translations use matching stable keys. The active button is visibly identifiable and accessible to assistive technology. Store the selected language and appearance in localStorage when available, with a safe default and graceful failure if storage is unavailable. No personal data is collected by application code.
 
 ## Interactive behavior and optional features
 
@@ -54,4 +54,11 @@ Use the supplied course repository template. Any reused fonts, icons, images or 
 
 ## Status
 
-This document defines the proposed design for iteration 1. No website implementation, executed tests or teacher approval is claimed.
+The initial baseline above describes the design before implementation. The sections below document the completed implementation.
+
+## Implemented design update
+
+The first baseline was expanded with a screenshot slideshow, two render switchers, scrapbook hobby collages and repeatable scroll-linked motion. The Projects section was refined to sage green. Privacy navigation, localized metadata, keyboard focus, language section preservation, reduced motion and mobile layouts were refined and tested. The optional interactive 3D viewer was not implemented; original renders are used instead. The architecture remains static and the files described above remain the basis of the implementation. Actual results are in docs/04_testing.md and docs/tests.csv.
+
+## Final status 6 Dec 2026
+The day palette uses pink, cream and sage. The night palette uses darker purple and sage surfaces with light text. One keyboard-accessible header control selects appearance and stores preferredTheme independently of preferredLanguage. A native dialog opens prints at available resolution, provides previous/next and Escape, and returns focus to the triggering print. Native details/summary elements expand localized study notes. Decorative record sleeves are selectable; they change the record label and artist caption without playing audio. A small scroll progress ribbon uses the existing throttled animation loop; all nonessential motion respects reduced-motion preferences. The project slideshow uses actual screenshots of Little Witch Big Forest. The two Blender controls show my original Mystery Shack and fantasy axe renders. The art gallery uses four of my own drawings, with separate full-resolution files. Study notes expand independently and use a short CSS transition in browsers that support it. The design chooses native controls and local assets over extra libraries, heavier viewers or external embeds. The dancer stays still until its button is pressed; the new regression test B16 verifies this. The 6 December browser results confirm the implemented interactions.

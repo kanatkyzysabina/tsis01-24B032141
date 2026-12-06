@@ -8,12 +8,12 @@ node "Visitor browser" {
   component "Translation data" as T
   component "Image and font assets" as A
   database "Browser localStorage
-(language only)" as L
+(language and appearance)" as L
   H --> C : styles
   H --> J : controls
   H --> A : display
   J --> T : read strings
-  J --> H : update language and UI
+  J --> H : update language, theme and UI
   J --> L : read/write preference
 }
 node "InfinityFree HTTPS host" as Host
