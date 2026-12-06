@@ -28,7 +28,7 @@ for p in root.glob('assets/**/*.webp'):
   im.verify()
  with Image.open(p) as im:
   assert not im.getexif(),p
-assert not any('—' in data[l][k] for l in data for k in data[l])
+assert not any('\u2014' in data[l][k] for l in data for k in data[l])
 assert '24B032141' not in (root/'index.html').read_text()
 assert not any(e.get('src','').startswith('http') for e in doc.xpath('//script'))
 print('Static checks PASS: 8 required sections; 3 language buttons; '+str(len(keys))+' translation keys in all three languages; all 12 local images readable, have alt text where used and have no EXIF metadata; all local anchors/assets exist; correct metadata; no student ID in HTML; no external scripts; no em dash in translations.')

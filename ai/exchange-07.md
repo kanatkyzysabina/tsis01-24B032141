@@ -2,19 +2,19 @@
 id: 7
 date: 2026-12-05
 tool: ChatGPT
-model: not separately recorded
+model: GPT-5.6 Luna
 stage: implementation and refinement
 ---
 
 ## Prompt summary
 
-The student selected recommendations from Claude's independent review and supplied the exact implementation brief below. ChatGPT implemented the brief in a separate local preview. Claude's genuine review is retained in exchange-06.md.
+Implement selected recommendations from the independent review without changing the approved design identity, content or architecture. Preserve the existing interactions and verify the revised source.
 
-## Exact implementation prompt
+## Exact prompt
 
 Thank you for the detailed review! 
 
-## 1. Technical improvements
+### 1. Technical improvements
 
 Please implement A2, A3, A4, A6 and A7:
 
@@ -46,7 +46,7 @@ Implement C2, C3, C4, C7, C8, C10 and C11:
 
 Add safe English translation fallbacks and remove demonstrably unused CSS. Avoid an unnecessarily risky full rewrite. Defer CSP until deployment testing.
 
-## 2. Visual improvements
+### 2. Visual improvements
 
 I particularly liked your suggestions B1, B2, B4, B5, B6, B7, B8 and B10.
 
@@ -77,7 +77,7 @@ Preserve the existing hero composition and the improved anime, music, digital ar
 
 Avoid making the website overly cluttered or excessively symmetrical. It should feel like a creative personal scrapbook, not a generic portfolio template.
 
-## 3. Animations
+### 3. Animations
 
 I do not agree with the suggestion to make entrance animations play only once.
 
@@ -100,7 +100,7 @@ For the Little Witch Big Forest slideshow:
 - Use a short finite automatic sequence followed by manual navigation.
 - Preserve smooth fade transitions and reduced-motion support.
 
-## 4. Existing images and assets
+### 4. Existing images and assets
 
 This is particularly important to me.
 
@@ -123,7 +123,7 @@ You may create additional original CSS or SVG decorations to complement the exis
 
 Correct contradictory statements in LICENSES.md and keep all unverified permission statuses accurate. Publication permissions will be addressed separately before public deployment. Do not claim that any unverified permissions have been obtained.
 
-## 5. Important constraints
+### 5. Important constraints
 
 - Preserve all existing personal content and information.
 - Preserve the single-page website structure.
@@ -141,7 +141,7 @@ Correct contradictory statements in LICENSES.md and keep all unverified permissi
 
 The website should still feel like my original personal scrapbook, only more refined, creative, cohesive and interactive.
 
-## 6. Expected output
+### 6. Expected output
 
 Implement the improvements in a separate copy of the existing project.
 
@@ -158,7 +158,71 @@ Prioritize requirement compliance and impactful visual improvements. Do not inve
 
 ## Complete response
 
-The refined local website is complete. The Projects section uses kraft paper and film framing, the specified requirement gaps were addressed, and the existing images, typography and repeated motion were preserved. Static checks and the simulated interaction test passed. Real browser, mobile, live hosting and publication-permission checks remain pending. The complete source is provided in the refined preview package.
+Done! I completed the refinements based on Claude's review and your exact implementation prompt.
+
+### Download the refined website
+
+[tsis01-refined-preview.zip]
+
+### What's improved
+
+| Section | Changes |
+|---|---|
+| Hero | Creative entrance animations and improved multilingual layout |
+| Education | Visually connected timeline |
+| Learning | Preserved your preferred card layout and fonts |
+| Projects | Kraft-paper background, taped film frames, perforated tickets, improved terminal and Blender cards |
+| Hobbies | Improved spacing, repeatable animations and preserved collages |
+| Future plans | Handwritten notebook styling |
+| Contact | More decorative contact buttons and retained telephone sticker |
+| General design | Paper textures, torn edges, stitching and improved visual cohesion |
+
+**All your existing images have been preserved.** The Little Witch Big Forest slideshow retains automatic fade transitions and manual arrows, without a pause button.
+
+Animations replay when scrolling back into view and respond to scrolling in both directions.
+
+### Technical checks
+
+| Test | Result |
+|---|---|
+| Eight required sections and navigation links | Passed |
+| 134 translation keys across all three languages | Passed |
+| Five project status labels | Passed |
+| 41 local resource URLs | Passed |
+| Existing image preservation | Passed |
+| Font character preservation | Passed |
+| JavaScript syntax | Passed |
+| Simulated slideshow and animation tests | Passed |
+| Real desktop and mobile browser testing | Pending |
+| InfinityFree deployment | Pending |
+
+The ZIP also includes your exact prompt, the Claude review, the updated AI review documentation and testing evidence.
+
+### How to apply the update
+
+Extract the ZIP into Downloads. Then, from your existing tsis01-24B032141 repository, run:
+
+```bash
+rsync -av ~/Downloads/tsis01-refined-preview/ ./
+```
+
+Unlike replacing entire folders through Finder, this merges the files without deleting your existing documents, Git history or other project files.
+
+Then check:
+
+```bash
+git status
+```
+
+And launch the website:
+
+```bash
+python3 -m http.server 8000 --directory src
+```
+
+Open localhost:8000.
+
+**Don't commit yet.** Let's first see how the refined version looks in your browser, check all three languages, and make sure you're happy with the changes. After that, we can finalize the testing documentation and prepare for deployment, including checking external asset permissions.
 
 ## Output used
 

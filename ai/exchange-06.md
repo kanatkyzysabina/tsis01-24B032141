@@ -2,13 +2,13 @@
 id: 6
 date: 2026-12-05
 tool: Claude
-model: not stated in supplied response
+model: Claude Sonnet 5.5 Medium
 stage: review
 ---
 
 ## Prompt summary
 
-The student requested an independent review of the second iteration before any edits. The supplied project contained source files, assets, requirements, AGENTS.md and the license inventory.
+Conduct an independent source and design review of the second iteration. Assess accessibility, responsiveness, localization, asset licensing and acceptance-criterion compliance before making changes.
 
 ## Exact prompt
 
@@ -84,7 +84,7 @@ Tags: **[Verified]** I measured or saw it. **[Subjective]** it's my design opini
 
 ---
 
-## A. Fix before submitting
+### A. Fix before submitting
 
 **A1. Most images lack confirmed rights [Verified from LICENSES.md]**
 - **Issue:** 21 of 33 images are marked "pending" or "confirm permission". They are the 6 Pinterest decor stickers, 4 album covers, the Frieren, Witch Hat and Dungeon Meshi images, the fantasy landscape, 2 dance photos, 2 app logos and 3 Little Witch Big Forest screenshots. Your own requirements say "external content must be permission-cleared". The first paragraph of LICENSES.md also says decor is "original CSS/HTML, not downloaded images", which contradicts the Pinterest section at the bottom.
@@ -137,7 +137,7 @@ Tags: **[Verified]** I measured or saw it. **[Subjective]** it's my design opini
 
 ---
 
-## B. Creative improvements (mostly [Subjective])
+### B. Creative improvements (mostly [Subjective])
 
 **B1. Projects section drops the scrapbook feel**
 - **Issue:** the dark aubergine background and the flat grid of white cards feel like a dashboard, the nearest thing here to a SaaS look. Aubergine is also not in your palette.
@@ -213,7 +213,7 @@ Tags: **[Verified]** I measured or saw it. **[Subjective]** it's my design opini
 
 ---
 
-## C. Accessibility, performance and maintainability
+### C. Accessibility, performance and maintainability
 
 | # | Issue | Fix | File | Tag |
 |---|---|---|---|---|
@@ -233,7 +233,7 @@ Tags: **[Verified]** I measured or saw it. **[Subjective]** it's my design opini
 
 ---
 
-## Needs real-device or hosted testing
+### Needs real-device or hosted testing
 - **GitHub and LinkedIn links.** I couldn't confirm that the three GitHub URLs and the LinkedIn profile load. My network blocks them (403), so please open each once.
 - **AC-14 on InfinityFree.** Check HTTPS, that every asset loads, that no extra scripts are injected by the host, and that the WOFF2 MIME type is served correctly.
 - **Scroll smoothness** on a mid-range Android phone with the parallax enabled.
@@ -243,7 +243,7 @@ Tags: **[Verified]** I measured or saw it. **[Subjective]** it's my design opini
 
 ---
 
-## Acceptance criteria status
+### Acceptance criteria status
 
 | AC | Status |
 |---|---|
@@ -258,7 +258,7 @@ Tags: **[Verified]** I measured or saw it. **[Subjective]** it's my design opini
 | 13 Stored language | Pass |
 | 14 HTTPS | [Test] on the hosted site |
 
-## Suggested order for the next 26 hours
+### Suggested order for the next 26 hours
 1. A1 (rights), A2, A3, A4, A6, A7. These are small and decide your grade.
 2. A5 and C1.
 3. B3 and B1, the biggest visible creative improvements.

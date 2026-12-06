@@ -1,10 +1,15 @@
-# Reflection (400-600 words)
+# Reflection
 
-## From first prompt to launch
+For this assignment I wanted to make a website that feels like me, not just an online CV. I like drawing, editing videos, music and making games, so I decided to use a scrapbook style. I wanted the website to have soft colours, paper details, handwritten text and some small animations. It was also important to include my education and coursework because the main purpose is still a student portfolio.
 
-## What I verified
+At first, I spent time deciding what information I wanted to share and how to divide the page into sections. Writing requirements helped me plan the website instead of adding random features all the time. I chose HTML, CSS and JavaScript because I did not need accounts or a database. Having the translations in a separate file also made it easier to manage the English, Russian and Kazakh versions.
 
-## Remaining limitations
+I used AI to help with implementation and then reviewed the results myself. Some suggestions were useful, such as adding the Privacy link to navigation and improving mobile layouts. Other suggestions did not really fit my idea. For example, I wanted the animations to work again when someone scrolls back to a section, rather than play only once. I also kept my original choice of fonts. I learned that it is better to give specific feedback, test the result and explain what should stay the same when asking for changes.
 
-## Next improvement
+One of the main problems I had was the language switch. When I changed the language while viewing my projects, the page sometimes jumped to another section because translated text changed the layout. The first browser tests failed, so we fixed the scroll position and tested it again. After that, I got 14 passing local checks and 15 passing hosted checks for that version. On 6 December I also asked another person to visit the published site on a phone. They liked the colours, found the text comfortable to read and did not notice any functional problems.
 
+Later I reread the rules about privacy and copyright. I decided to remove external album covers, anime images and other reference pictures that I could not confidently use. I kept my own photographs, artwork and Blender renders. For our Unity game, I drew the character and backgrounds, and my teammate agreed that I could show screenshots. I also added a night theme, more detailed course notes and a gallery where visitors can see my art in a larger size. These features made the portfolio feel much more personal.
+
+After uploading the new version, I ran the checks again in Chrome. I got 19 passing local checks and 20 passing hosted checks, with no failures. I also fixed the dancer because it moved before the button was pressed. The new test checks that it stays still until the visitor activates it. I also checked all three languages and both contact links in Safari. The portfolio uses images of my 3D models instead of an interactive model viewer. In the future I would like to try adding a 3D viewer and improve the site as I finish more university projects.
+
+This assignment helped me understand the importance of planning, checking AI suggestions and testing changes instead of assuming that everything works. I also learned to make smaller Git commits and keep the documentation consistent with the actual website.
