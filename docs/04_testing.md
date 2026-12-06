@@ -16,7 +16,7 @@ The static and mocked checks verified source paths, WebP decoding, translation k
 
 ## Safari compatibility and external links (6 December 2026)
 
-I opened the hosted website in Safari on my Mac at 15:45 to 15:46. The English, Russian and Kazakh home pages and desktop menu labels displayed correctly. I reached Contact and saw the privacy notice in Kazakh. GitHub opened my public profile. LinkedIn opened its sign-in/registration page; the profile itself requires authentication. The six screenshots and observations are in docs/evidence/safari-2026-12-06/. Results are recorded as T-106 to T-109.
+I opened the hosted website in Safari on my Mac at 15:45 to 15:46. The English, Russian and Kazakh home pages and desktop menu labels displayed correctly. I reached Contact and saw the privacy notice in Kazakh. GitHub opened my public profile. LinkedIn opened its sign-in/registration page; the profile itself requires authentication. The LinkedIn profile opens correctly when signed in, while visitors without an active session may be redirected to the sign-in page. The six screenshots and observations are in docs/evidence/safari-2026-12-06/. Results are recorded as T-106 to T-109.
 
 The static portfolio has no form element, so form submission testing is not applicable (T-110).
 
